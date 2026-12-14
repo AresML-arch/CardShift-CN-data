@@ -1,0 +1,33 @@
+{
+  "base_records": 3280,
+  "distinct_files": 2168,
+  "files": {
+    "inputs.jsonl": "673560a71d7c8edfd96fd0412be7ea90a0af4037b539b0e71367d6d15d3fd264",
+    "lists.jsonl": "27c40d893ae686e98ec0112515865f21379a8322793a4ccb88d9718d00ada164",
+    "media.json": "4a621c5a782eab14656d9b423645d561ddd714cdd25cb8f2dbbfe8cef0c94e48",
+    "pairs.jsonl": "e3f4117a556d0757bb21f6c905bb3747382cfbf75ff73ca905d5bd23e72cf91c",
+    "references.jsonl": "a03980cabe8204915757c8ab340fdb1b0931b000f84352b9a8a6a5d0c83809d9"
+  },
+  "frame_inputs": 193,
+  "image_bytes": 949768714,
+  "inference_rows": 3473,
+  "pairs": {
+    "frame": 193,
+    "photo": 6,
+    "request": 726,
+    "single_char": 21
+  },
+  "pools": {
+    "all_negative": 62,
+    "all_positive": 61,
+    "incomplete": 196,
+    "mixed": 150
+  },
+  "queries": 469,
+  "release": "1.0.0",
+  "suite": "CardShift-CN",
+  "tasks": {
+    "recall": 1451,
+    "single": 1829
+  }
+}
