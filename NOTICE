@@ -1,0 +1,6 @@
+CardShift-CN evaluation data
+Copyright 2026 CardShift-CN contributors
+
+This release includes de-identified Chinese requests, catalog text, product photographs and historical relevance judgments from a shopping assistant. The provider authorized publication of the de-identified benchmark and product images. The names of contributors are withheld for double-anonymous review. The accompanying Apache License 2.0 covers the released materials to the extent of the contributors' rights. It does not grant third-party trademark, privacy, publicity or other rights the contributors do not hold.
+
+Changes from the internal snapshot include pseudonymous identifiers, omission of flagged items and removal of embedded metadata. Commercial brand and product names that are part of the task describe the goods and do not indicate endorsement. A rights holder may use GitHub's content reporting mechanisms to request review. Retain the license and applicable notices when redistributing, and state your modifications.
